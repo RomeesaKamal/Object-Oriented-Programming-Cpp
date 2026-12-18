@@ -1,0 +1,5 @@
+101|OOP|4|omer@ciitwah.edu.pk|1
+102|DLD|4|nadia@ciitwah.edu.pk|1
+103|EDC|4|maliha@ciitwah.edu.pk|1
+104|DE|3|sarfaraz@ciitwah.edu.pk|0
+105|SE|3|riaz@ciitwah.edu.pk|0

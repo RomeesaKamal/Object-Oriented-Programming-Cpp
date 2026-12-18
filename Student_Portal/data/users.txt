@@ -1,0 +1,12 @@
+admin|admin123|admin|Default Admin|admin@portal.edu|028201832490-4
+FA25-BCE-059|romeesa|student|Romeesa Kamal|abc@gmail.com|12345678901
+omer@ciitwah.edu.pk|omer|teacher|Dr.Omer Chughtai|omer@ciitwah.edu.pk|1234567893
+nadia@ciitwah.edu.pk|nadia|teacher|Dr.Nadia Nawaz|nadia@ciitwah.edu.pk|1234567890
+maliha@ciitwah.edu.pk|malija|teacher|Dr.Maliha Amjad|maliha@ciitwah.edu.pk|12345678
+sarfaraz@ciitwah.edu.pk|sarfaraz|teacher|Dr.Sarfaraz Malik|sarfaraz@ciitwah.edu.pk|098763672910
+riaz@ciitwah.edu.pk|raiz|teacher|Dr.Riaz Hussain Junejo|riaz@ciitwah.edu.pk|73897290342907
+FA25-BCE-048|afra|student|Afra Tahir|abc@gmail.com|739220
+FA25-BCE-022|zainab|student|Zainab Asif|abc@gmail.com|123459786
+FA25-BCE-007|talha|student|Talha|abc@gmail.com|1245676454
+FA25-BCE-038|ismail|student|Malik Ismail|abc@gmail.com|1243567898765
+FA25-BCE-015|saad|student|Saad Amir|abc@gmail.com|12345678
