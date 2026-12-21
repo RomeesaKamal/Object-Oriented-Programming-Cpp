@@ -20,6 +20,7 @@ class Student
     }
 };
 
+
 int main (void)
 {
     Student s1;

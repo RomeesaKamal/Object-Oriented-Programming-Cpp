@@ -11,7 +11,7 @@ class Base
 
 };
 
-// calling base dunction using derived class object
+// calling base function using derived class object
 
 class Derived : public Base
 {
