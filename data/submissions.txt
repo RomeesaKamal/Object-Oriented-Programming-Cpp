@@ -1,2 +1,0 @@
-1|FA25-BCE-059|class { public: int c; };|Pending
-1|FA25-BCE-048|[File: data/submission_files/20261218_003012_808_Assignment No 1 Solution.pdf]|Submitted
